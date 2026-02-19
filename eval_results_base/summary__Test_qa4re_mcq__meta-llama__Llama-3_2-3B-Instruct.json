@@ -1,0 +1,20 @@
+{
+  "questions_file": "BioRED/Test.qa4re2.mcq.jsonl",
+  "questions_file_name": "Test.qa4re2.mcq.jsonl",
+  "questions_file_stem": "Test.qa4re2.mcq",
+  "num_questions": 482,
+  "model": {
+    "dataset_file": "BioRED/Test.qa4re2.mcq.jsonl",
+    "dataset_name": "Test.qa4re2.mcq.jsonl",
+    "model": "meta-llama/Llama-3.2-3B-Instruct",
+    "model_tag": "meta-llama__Llama-3_2-3B-Instruct",
+    "run_name": "Test_qa4re2_mcq__meta-llama__Llama-3_2-3B-Instruct",
+    "num_questions": 482,
+    "num_correct": 225,
+    "accuracy": 0.46680497925311204,
+    "num_unparsable": 0,
+    "parsed_rate": 1.0,
+    "use_rag": false,
+    "predictions_file": "BioRED/eval_results_base/Test_qa4re2_mcq__meta-llama__Llama-3_2-3B-Instruct.predictions.jsonl"
+  }
+}

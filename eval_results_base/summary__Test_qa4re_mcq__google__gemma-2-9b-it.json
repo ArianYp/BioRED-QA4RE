@@ -1,0 +1,20 @@
+{
+  "questions_file": "BioRED/Test.qa4re2.mcq.jsonl",
+  "questions_file_name": "Test.qa4re2.mcq.jsonl",
+  "questions_file_stem": "Test.qa4re2.mcq",
+  "num_questions": 482,
+  "model": {
+    "dataset_file": "BioRED/Test.qa4re2.mcq.jsonl",
+    "dataset_name": "Test.qa4re2.mcq.jsonl",
+    "model": "google/gemma-2-9b-it",
+    "model_tag": "google__gemma-2-9b-it",
+    "run_name": "Test_qa4re2_mcq__google__gemma-2-9b-it",
+    "num_questions": 482,
+    "num_correct": 291,
+    "accuracy": 0.6037344398340249,
+    "num_unparsable": 0,
+    "parsed_rate": 1.0,
+    "use_rag": false,
+    "predictions_file": "BioRED/eval_results_base/Test_qa4re2_mcq__google__gemma-2-9b-it.predictions.jsonl"
+  }
+}
